@@ -1,1 +1,1 @@
-Header only helper library for OpenAPI Generator generic-cpp-client.
+Header only helper library for OpenAPI Generator generic-cpp.

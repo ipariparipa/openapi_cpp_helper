@@ -436,7 +436,7 @@ inline bool value_is<long long>(const value::ref & v)
     if(auto b = rapidjson_serializer::cast_to(v))
         return b->val()->IsInt64();
 
-    return { };
+    return false;
 }
 
 template<>
@@ -445,7 +445,7 @@ inline bool value_is<bool>(const value::ref & v)
     if(auto b = rapidjson_serializer::cast_to(v))
         return b->val()->IsBool();
 
-    return { };
+    return false;
 }
 
 }}

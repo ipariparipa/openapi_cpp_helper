@@ -23,6 +23,8 @@
 namespace _types
 {
 
+using no_type = std::monostate;
+
 template<typename ...T>
 using variant = std::variant<T...>;
 
